@@ -11,6 +11,6 @@ Participantes do grupo:
 ***
 
 
-Entrega: TG2 - Levantamento de requisitos (06/09/2002)
+Entrega: TG2 - Levantamento de requisitos (06/09/2022)
  
 * [Requisitos consolidados e priorizados (Coletivo)](https://github.com/JoaoVictorPimenta/Dora-A-Engenheira/wiki/Requisitos-consolidados-e-priorizados-(Coletivo))
