@@ -1,3 +1,8 @@
 Bem vindo(a) ao Wiki do Dora-A-Engenheira!
 Para acessar as entregas individuais, acesse as páginas a direita!
 
+Participantes do grupo:
+
+- Claudia Fiorentino Andrade
+- João Victor Pimenta
+- Thiago Quadrado Estacio
