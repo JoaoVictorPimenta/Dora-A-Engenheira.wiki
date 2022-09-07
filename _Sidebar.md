@@ -1,5 +1,5 @@
 **Início**
-*[Home](https://github.com/JoaoVictorPimenta/Dora-A-Engenheira/wiki)
+* [Home](https://github.com/JoaoVictorPimenta/Dora-A-Engenheira/wiki)
 
 **TG2 - Levantamento de requisitos**
 * [Requisitos consolidados e priorizados (Coletivo)](https://github.com/JoaoVictorPimenta/Dora-A-Engenheira/wiki/Requisitos-consolidados-e-priorizados-(Coletivo))
